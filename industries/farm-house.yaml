@@ -1,0 +1,16 @@
+available: false
+callbacks: ''
+cargoAcceptance: []
+cargoProduction: []
+colour: 1
+fundCostMultiplier: 13
+id: 0
+layout:
+- - - -1
+name: Farm House
+placement: anywhere
+probabilityInGame: 0
+probabilityMapGen: 0
+prospectChance: 75
+tiles: []
+type: primary
